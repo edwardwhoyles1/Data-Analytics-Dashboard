@@ -4,8 +4,6 @@ An interactive, three-page Power BI report analyzing 2024–2026 sales for a Can
 
 **Tools:** Power BI Desktop, DAX
 
-![Overview page](images/overview.png)
-
 ## Project Goal
 
 Give sales and purchasing teams a single place to answer:
